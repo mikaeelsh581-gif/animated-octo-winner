@@ -1,0 +1,67 @@
+# Built-in KB profiles. Values are tuned starting points — edit live with /kb gui.
+
+profiles:
+  zest-pvp:
+    horizontal: 0.40
+    vertical: 0.365
+    sprint-horizontal: 0.48
+    sprint-vertical: 0.375
+    wtap-horizontal: 0.52
+    wtap-vertical: 0.385
+    zest-horizontal: 0.56
+    zest-vertical: 0.395
+    zest-attacker-damping: 0.85
+    air-horizontal: 0.46
+    air-vertical: 0.34
+
+  bedwars:
+    horizontal: 0.38
+    vertical: 0.36
+    sprint-horizontal: 0.45
+    sprint-vertical: 0.37
+    wtap-horizontal: 0.48
+    wtap-vertical: 0.38
+    zest-horizontal: 0.50
+    zest-vertical: 0.39
+    zest-attacker-damping: 0.90
+    air-horizontal: 0.44
+    air-vertical: 0.33
+
+  buildffa:
+    horizontal: 0.36
+    vertical: 0.355
+    sprint-horizontal: 0.43
+    sprint-vertical: 0.365
+    wtap-horizontal: 0.46
+    wtap-vertical: 0.375
+    zest-horizontal: 0.49
+    zest-vertical: 0.385
+    zest-attacker-damping: 0.92
+    air-horizontal: 0.42
+    air-vertical: 0.32
+
+  sumo:
+    horizontal: 0.52
+    vertical: 0.36
+    sprint-horizontal: 0.60
+    sprint-vertical: 0.37
+    wtap-horizontal: 0.66
+    wtap-vertical: 0.38
+    zest-horizontal: 0.72
+    zest-vertical: 0.39
+    zest-attacker-damping: 0.80
+    air-horizontal: 0.58
+    air-vertical: 0.34
+
+  combo:
+    horizontal: 0.34
+    vertical: 0.33
+    sprint-horizontal: 0.38
+    sprint-vertical: 0.335
+    wtap-horizontal: 0.40
+    wtap-vertical: 0.34
+    zest-horizontal: 0.42
+    zest-vertical: 0.345
+    zest-attacker-damping: 0.95
+    air-horizontal: 0.36
+    air-vertical: 0.31

@@ -1,0 +1,43 @@
+# KnockbackSandbox global config
+# Per-profile KB values live in profiles.yml.
+
+active-profile: zest-pvp
+
+engine:
+# If true, cancel Bukkit's PlayerVelocityEvent on ticks we handle ourselves.
+  cancel-native-velocity: true
+# Hit delay in ticks (1.8 vanilla = 20; competitive PvP = 8-10).
+  hit-delay-ticks: 10
+# Divide final velocity by this (lower = harder KB).
+  friction: 1.0
+# Absolute vertical cap after all multipliers.
+  vertical-cap: 0.42
+# Height from which the altitude multiplier kicks in.
+  height-limit-y: 1.4
+# Extra vertical multiplier when attacker is above victim past height-limit-y.
+  height-vertical-multiplier: 1.08
+
+detection:
+# Max ms between sprint-reset packet and hit to classify as W-Tap.
+  sprint-reset-window-ms: 300
+# Max ms between sprint reset + strafe flip and hit to classify as Zest-Tap.
+  zest-tap-window-ms: 180
+
+projectile:
+# Horizontal/vertical for arrows and snowballs/eggs.
+  horizontal: 0.42
+  vertical: 0.36
+# Multiplier per Punch level.
+  punch-per-level: 0.5
+
+enchantments:
+# Multiplier per Knockback level on melee hits.
+  knockback-per-level: 0.4
+
+gui:
+  title: "&8KnockbackSandbox &7» Live Editor"
+  step-main: 0.02
+  step-shift: 0.005
+  step-tick: 1
+  step-ms-main: 10
+  step-ms-shift: 5
